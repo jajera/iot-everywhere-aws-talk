@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "@iconify-json/mdi": "^1.2.3",
-    "@slidev/cli": "^53.5.1",
+    "@slidev/cli": "^53.5.2",
     "@slidev/theme-seriph": "^0.25.0"
   },
   "overrides": {
